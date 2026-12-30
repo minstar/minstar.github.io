@@ -180,3 +180,7 @@ exploration modes held for k turns — deserve the GPUs.
 The trajectory my agent burned this morning is still sitting in a log somewhere, priced like
 a phone bill and used like scratch paper. FlashSAC's actual provocation is that the log was
 the training set all along.
+
+---
+
+> **Interactive companion:** compare disposable on-policy GRPO/PPO rollouts against 4x off-policy replay buffers, external MCP/search tool-wait stalls, and LoRA/TT-OPD GPU cost in the [Agentic RL Rollout & Post-Training Cost Calculator](https://minstar.github.io/haru-tools/en/rl-posttraining-cost.html?train_prompts=20000&group_rollouts_g=8&tokens_per_rollout=3072&tool_wait_sec=4.5&replay_reuse_k=4&peft_mode=1&h100_count=8&gpu_rate_hr=2.5&compare=1#tool).

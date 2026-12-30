@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "verified_at": "2026-12-30",
   "publisher": "Minbyul Jeong · Haru Tools",
   "homepage": "https://minstar.github.io/haru-tools/",
@@ -8,9 +8,9 @@
   "remote_mcp_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
   "agent_card": "https://minstar.github.io/haru-tools/.well-known/agent-card.json",
   "catalog_counts": {
-    "korean_calculators": 130,
-    "english_calculators": 47,
-    "total_calculators": 177,
+    "korean_calculators": 135,
+    "english_calculators": 52,
+    "total_calculators": 187,
     "playbook_hubs": 7,
     "korean_hubs": 4,
     "english_hubs": 3
@@ -25,8 +25,8 @@
     {
       "name": "haru-tools",
       "title": "Haru Tools (하루도구) — Full Bilingual Calculators & URL-as-API Handoff Skill",
-      "description": "Master skill covering all 130 Korean + 47 English (177 total) deterministic calculators and 7 Topic Playbook Hubs: 2026-2027 Korean Year-End Tax Refund, Marriage & Childbirth 300M Gift Tax, Mortgage Stress DSR 40%, NPS Early vs Delayed Pension, Car Acquisition Tax & Installment, 2027 Cheongyak & 1-Home Upgrade Tax, Retirement Pension & NHIS 20M Cliff, ETF Dividend Compound & ISA, Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6, AI/Cloud FinOps, and South Korea Inbound Travel.",
-      "version": "1.7.0",
+      "description": "Master skill covering all 135 Korean + 52 English (187 total) deterministic calculators and 7 Topic Playbook Hubs: Korea Expat 19% Flat Tax Break-Even & F-2-7 Visa Points, 2026-2027 Korean Year-End Tax Refund, Marriage & Childbirth 300M Gift Tax, Mortgage Stress DSR 40%, NPS Early vs Delayed Pension, Car Acquisition Tax & Installment, 2027 Cheongyak & 1-Home Upgrade Tax, Retirement Pension & NHIS 20M Cliff, ETF Dividend Compound & ISA, Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6, AI Infra & Cloud FinOps (VRAM/KV-Cache Self-Host, Agentic RL Rollouts, Search-Agent Over-Reflection Waste), and South Korea Inbound Travel.",
+      "version": "1.8.0",
       "files": [
         "SKILL.md"
       ],
@@ -50,20 +50,24 @@
       "tags": [
         "korea-finance",
         "korea-tax",
+        "korea-expat",
+        "f27-visa",
         "housing",
         "retirement",
         "payroll",
         "etf-dividend",
         "ai-finops",
+        "vram-kv-cache",
+        "rl-posttraining",
         "korea-travel",
         "url-as-api"
       ]
     },
     {
       "name": "llm-finops-calculator",
-      "title": "AI, Voice, Reasoning & Cloud FinOps Calculator Skill",
-      "description": "Specialized FinOps skill for Realtime Voice API audio tokens, Reasoning Model hidden thinking-token multipliers, Anthropic/OpenAI Prompt Caching 5m (1.25x) vs 1h (2.0x) TTL and Batch API 50% break-even, Multi-Step ReAct Search Agent quadratic O(N^2) context + search API unit economics, $20/$200 AI subscription vs cached BYOK API break-even, 7-model LLM budgets, RAG chunk overlap embeddings, LLM-as-a-Judge eval, GPU hours, and Cloudflare R2.",
-      "version": "1.7.0",
+      "title": "AI Infra, Voice, Reasoning & Cloud FinOps Calculator Skill",
+      "description": "Specialized AI Infra & FinOps skill for LLM GPU VRAM & KV-Cache Quantization / Self-Host vs. API break-even (vram-selfhost-breakeven), Agentic RL Rollout & Post-Training GPU cost comparing GRPO/PPO vs. off-policy replay buffers, tool-wait stalls, and LoRA/TT-OPD (rl-posttraining-cost), Search-Agent Over-Reflection quadratic token & SERP API waste (agent-overreflection-waste), Realtime Voice API audio tokens, Reasoning Model hidden thinking-token multipliers, Anthropic/OpenAI Prompt Caching 5m (1.25x) vs 1h (2.0x) TTL and Batch API 50% break-even, Multi-Step ReAct Search Agent quadratic O(N^2) context + search API unit economics, $20/$200 AI subscription vs cached BYOK API break-even, 7-model LLM budgets, RAG chunk overlap embeddings, LLM-as-a-Judge eval, GPU hours, and Cloudflare R2.",
+      "version": "1.8.0",
       "files": [
         "SKILL.md"
       ],
@@ -81,6 +85,9 @@
       ],
       "tags": [
         "ai-finops",
+        "vram-kv-cache",
+        "rl-posttraining",
+        "over-reflection",
         "voice-api",
         "reasoning-tokens",
         "prompt-caching",
@@ -95,7 +102,7 @@
       "name": "korea-travel-calculator",
       "title": "South Korea Inbound Travel Cost & Hangul Vendor Show-Card Skill",
       "description": "Specialized South Korea travel skill covering Seoul Climate Card Tourist Pass vs T-money and asymmetric ICN AREX inbound/outbound rules, 2026 Korea Tourist VAT Tax Refund step-brackets and instant refund caps, Airport FX & roaming vs Myeongdong/WOWPASS & eSIM, Incheon Airport free transit tour timing, Seoul Station 3D luggage locker fit, Gwangjang Market street-food/allergy Hangul show-cards, Busan Jagalchi live seafood splits, and Haeundae Sky Capsule.",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "files": [
         "SKILL.md"
       ],

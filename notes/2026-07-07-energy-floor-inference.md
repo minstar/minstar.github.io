@@ -69,3 +69,7 @@ and by how much, most plausibly by dropping the resident weights into a lower-po
 memory tier? And the hardest, least-claimed case sits at the very bottom —
 intermittent, harvested-power inference, where "how far can it run" stops being about
 watts and becomes about making forward progress at all.
+
+---
+
+> **Interactive companion:** estimate resident weight + KV-cache VRAM tiers, memory-bandwidth decode ceilings, and self-host vs. API break-even across FP16/FP8/INT4/2-bit in the [LLM GPU VRAM & Self-Host Break-Even Calculator](https://minstar.github.io/haru-tools/en/vram-selfhost-breakeven.html?model_params_b=70&active_params_b=70&weight_bits=4&kv_bits=4&context_len=16384&concurrent_seqs=16&gpu_tier=0&monthly_tokens_m=600&compare=1#tool).

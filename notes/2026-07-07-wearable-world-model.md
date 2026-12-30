@@ -70,3 +70,7 @@ like Orion already does. The honest, publishable target is (a): quantize and dis
 a V-JEPA-class latent encoder down to NPU class and measure where dynamics-prediction
 quality falls off a cliff. That's a paper. "KV-cache your way onto glasses" is, for
 now, a category error I talked myself into.
+
+---
+
+> **Interactive companion:** model 2-bit weight + 4-bit KV-cache memory footprints and decode bandwidth floors in the [LLM GPU VRAM & KV-Cache Quantization Calculator](https://minstar.github.io/haru-tools/en/vram-selfhost-breakeven.html?model_params_b=8&active_params_b=8&weight_bits=2&kv_bits=4&context_len=8192&concurrent_seqs=1&gpu_tier=3&monthly_tokens_m=200&compare=1#tool).

@@ -122,3 +122,7 @@ unverified, so allow one more novel search. It has to be state-conditioned becau
 coarse action-type verifier, the kind that only checks "was the next step a search,"
 would happily reward search-after-search and reinforce the exact over-reflection I'm
 trying to remove.
+
+---
+
+> **Interactive companion:** quantify quadratic post-confirmation token waste, SERP API spend, and p95 latency impact from the empirical 62.8% / +21-turn Type-B over-reflection tail in the [Search-Agent Over-Reflection Token Waste Calculator](https://minstar.github.io/haru-tools/en/agent-overreflection-waste.html?monthly_queries=50000&confirm_turn=5&extra_waste_turns=21&overreflect_pct=62.8&tokens_per_turn=2200&in_rate_1m=1.2&out_rate_1m=10&search_cpi_1k=5&compare=1#tool).
