@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "name": "haru-tools",
   "display_name": "Haru Tools (하루도구) - URL-as-API Calculators & Statutory Benchmarks",
-  "version": "1.4.0",
+  "version": "1.6.0",
   "verified_at": "2026-12-30",
-  "description": "Zero-backend bilingual (125 KO / 42 EN) calculators and statutory benchmarks for Korean 2027 Cheongyak & Stress DSR 3, 1-home upgrade tax, retirement private pension & NHIS dependent cliff, personal finance, payroll/minimum wage & weekly holiday pay/parental leave 6+6/severance/tax, Seoul housing, AI/Cloud FinOps (GPT-4.1, Claude Sonnet 4, Gemini 2.5, DeepSeek-V3), and Korea Inbound Travel. Exposes a zero-install remote Streamable HTTP MCP endpoint, a local stdio MCP server (mcp-server/), CLI Agent Skills (skills/), in-browser WebMCP tools (navigator.modelContext), and CORS-enabled JSON endpoints (/api/v1/).",
+  "description": "Zero-backend bilingual (128 KO / 45 EN) calculators and statutory benchmarks for Korean 2026/2027 Year-End Tax Refund, Marriage 300M Gift Tax, Mortgage Stress DSR 40%, NPS Early/Delayed Pension, Car Acquisition Tax & Installment, 2027 Cheongyak & Stress DSR 3, 1-home upgrade tax, retirement private pension & NHIS dependent cliff, personal finance, payroll/minimum wage & weekly holiday pay/parental leave 6+6/severance/tax, Seoul housing, AI/Cloud FinOps (GPT-4.1, Claude Sonnet 4, Gemini 2.5, DeepSeek-V3), and Korea Inbound Travel. Exposes a zero-install remote Streamable HTTP MCP endpoint, a local stdio MCP server (mcp-server/), CLI Agent Skills (skills/), in-browser WebMCP tools (navigator.modelContext), and CORS-enabled JSON endpoints (/api/v1/).",
   "homepage": "https://minstar.github.io/haru-tools/",
   "repository": "https://github.com/minstar/haru-tools",
   "mcp_server": {

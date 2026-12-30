@@ -1,13 +1,13 @@
 # minstar.github.io · Haru Tools (하루도구) — Origin-Root AI Discovery Index
 
-> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **125 Korean calculators + 42 English calculators (167 interactive tools total)** + **4 Topic Playbook Hubs** covering 2026–2027 Korean Year-End Tax Refund & Mortgage Stress DSR, Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
+> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **128 Korean calculators + 45 English calculators (173 interactive tools total)** + **4 Topic Playbook Hubs** covering 2026–2027 Korean Year-End Tax Refund, Marriage & Childbirth 300M Gift Tax, Mortgage Stress DSR, NPS Early vs. Delayed Pension, Car Acquisition Tax & Installment, Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
 
-> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2026·2027 연말정산 카드 25% 황금비율·환급액, 주택담보대출 원리금균등·원금균등·체증식·스트레스 DSR 40% 한도, 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **125종(KO) + 42종(EN) = 총 167종**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
+> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2026·2027 연말정산 카드 25% 황금비율·환급액, 혼인·출산 3억 증여세 공제·10년 합산·세대생략, 주택담보대출 원리금균등·원금균등·체증식·스트레스 DSR 40% 한도, 국민연금 조기수령(-30%) vs 연기연금(+36%) 손익분기 연령, 자동차 취등록세(전기차·경차·다자녀 감면)·공채할인·할부, 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **128종(KO) + 45종(EN) = 총 173종**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
 
 ## Primary Discovery & Machine-Readable Endpoints
 
-- [Haru Tools Korean Hub (125 Calculators)](https://minstar.github.io/haru-tools/)
-- [Haru Tools English Hub (42 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Haru Tools Korean Hub (128 Calculators)](https://minstar.github.io/haru-tools/)
+- [Haru Tools English Hub (45 Calculators)](https://minstar.github.io/haru-tools/en/)
 - [Live Remote Streamable-HTTP MCP Endpoint](https://haru-tools-telemetry.minstar-haru.workers.dev/mcp)
 - [Korean & Bilingual Catalog Index (`llms.txt`)](https://minstar.github.io/haru-tools/llms.txt)
 - [Full Parameter Specification (`llms-full.txt`)](https://minstar.github.io/haru-tools/llms-full.txt)
@@ -36,6 +36,12 @@
 
 ## Top Korean Actionable Deep-Link Templates (`&compare=1`)
 
+- **2026·2027 증여세·혼인·출산 3억 공제 계산기 (`gift-tax-marriage`)**: 직계존속 기본공제(성년 5천·미성년 2천) + 혼인·출산 추가공제 1억(양가 분산 최대 3억 무세금), 10년 합산, 세대생략 할증(30%/40%), 3개월 자진신고 3% 세액공제
+  - Template: `https://minstar.github.io/haru-tools/gift-tax-marriage.html?gift_amount={gift_amount}&prior_gift_10yr={prior_gift_10yr}&donor_relation={donor_relation}&marriage_birth_ded={marriage_birth_ded}&gen_skip={gen_skip}&timely_filing={timely_filing}&compare=1`
+- **2026·2027 국민연금 조기수령(-30%) vs 연기연금(+36%) 손익분기 계산기 (`nps-early-delayed`)**: 정상 개시연령(63·64·65세) 기준 조기(-6%/년) vs 연기(+7.2%/년) 누적 역전 연령(76.7세·83.9세) 및 건보 피부양자 연 2,000만 원 절벽 동시 판정
+  - Template: `https://minstar.github.io/haru-tools/nps-early-delayed.html?base_monthly_nps={base_monthly_nps}&normal_start_age={normal_start_age}&early_years={early_years}&delay_years={delay_years}&target_age={target_age}&other_nhis_income_yr={other_nhis_income_yr}&compare=1`
+- **2026·2027 자동차 취등록세·공채할인·할부 월 납입금 계산기 (`car-tax-installment`)**: 공급가액(÷1.1) 기준 취득세 7%/경차 4%·전기차(140만)·경차(75만)·다자녀(70만/140만) 감면, 공채할인, 원리금균등 월 할부금 및 총 구매비용 계산
+  - Template: `https://minstar.github.io/haru-tools/car-tax-installment.html?vehicle_price={vehicle_price}&car_type={car_type}&bond_discount_pct={bond_discount_pct}&down_payment={down_payment}&loan_rate_pct={loan_rate_pct}&loan_months={loan_months}&extra_reg_fee={extra_reg_fee}&compare=1`
 - **2026·2027 연말정산 카드 25% 환급액 계산기 (`year-end-tax-refund`)**: 총급여 25% 최저사용금액 문턱(신용카드 15% 우선 차감)·체크카드 30%·전통시장/대중교통 40% 추가한도 및 연금/IRP 세액공제 합산 환급액·황금비율 코칭
   - Template: `https://minstar.github.io/haru-tools/year-end-tax-refund.html?annual_salary={annual_salary}&credit_spend={credit_spend}&debit_cash_spend={debit_cash_spend}&market_transit_spend={market_transit_spend}&pension_irp_paid={pension_irp_paid}&marginal_tax_bracket={marginal_tax_bracket}&compare=1`
 - **2026·2027 주택담보대출 상환액·스트레스 DSR 40% 계산기 (`mortgage-dsr-schedule`)**: 원리금균등·원금균등·체증식 월 상환액·총이자 절감액 비교 및 수도권 스트레스 DSR 3단계(+1.5%p) 40% 대출한도 판정
@@ -96,3 +102,13 @@
   - Template: `https://minstar.github.io/haru-tools/en/minimum-wage-juhyu.html?hourly_wage={hourly_wage}&weekly_hours={weekly_hours}&work_days={work_days}&weeks_per_month={4.345|4}&night_ot_hours_wk={night_ot_hours_wk}&biz_size={1|0}&deduct_mode={0|1|2}&compare=1`
 - **Korea Parental Leave Pay & 6+6 Dual-Parent Bonus (`en/parental-leave-pay`)**: ₩2.5M single cap, 0% post-return retention (100% paid monthly), 6+6 dual-parent up to ₩4.5M/mo each + infant parent allowance
   - Template: `https://minstar.github.io/haru-tools/en/parental-leave-pay.html?ordinary_wage_a={ordinary_wage_a}&leave_months_a={leave_months_a}&scheme_mode={0|1}&ordinary_wage_b={ordinary_wage_b}&leave_months_b={leave_months_b}&child_age_tier={0|1|2}&compare=1`
+- **Korea 2026–2027 Year-End Tax Refund & 25% Card Golden Ratio (`en/year-end-tax-refund`)**: 25% salary threshold (credit 15% deducted first), 30% debit/cash & 40% market/transit caps + Pension/IRP 16.5%/13.2% credit
+  - Template: `https://minstar.github.io/haru-tools/en/year-end-tax-refund.html?annual_salary={annual_salary}&credit_spend={credit_spend}&debit_cash_spend={debit_cash_spend}&market_transit_spend={market_transit_spend}&pension_irp_paid={pension_irp_paid}&marginal_tax_bracket={marginal_tax_bracket}&compare=1`
+- **Korea 2026–2027 Mortgage Payment & Stress DSR 40% Limit (`en/mortgage-dsr-schedule`)**: Equal P&I vs. Equal Principal vs. Graduated total interest comparison + Stress DSR Phase 3 (+1.5%p) 40% cap
+  - Template: `https://minstar.github.io/haru-tools/en/mortgage-dsr-schedule.html?loan_amount={loan_amount}&annual_rate={annual_rate}&loan_years={loan_years}&grace_months={grace_months}&annual_income={annual_income}&stress_add_rate={stress_add_rate}&other_debt_annual={other_debt_annual}&compare=1`
+- **Korea Gift Tax & Marriage/Childbirth 300M Deduction (`en/gift-tax-marriage`)**: 150M per spouse (300M couple tax-free), 10-year prior gift aggregation, 30%/40% generation-skipping surcharge & 3% timely filing discount
+  - Template: `https://minstar.github.io/haru-tools/en/gift-tax-marriage.html?gift_amount={gift_amount}&prior_gift_10yr={prior_gift_10yr}&donor_relation={donor_relation}&marriage_birth_ded={marriage_birth_ded}&gen_skip={gen_skip}&timely_filing={timely_filing}&compare=1`
+- **Korea NPS Early (-30%) vs. Delayed (+36%) Pension Break-Even (`en/nps-early-delayed`)**: Exact crossover ages (76.7 / 83.9 at age 65), cumulative lifetime payout & 20M KRW NHIS dependent cliff check
+  - Template: `https://minstar.github.io/haru-tools/en/nps-early-delayed.html?base_monthly_nps={base_monthly_nps}&normal_start_age={normal_start_age}&early_years={early_years}&delay_years={delay_years}&target_age={target_age}&other_nhis_income_yr={other_nhis_income_yr}&compare=1`
+- **Korea Car Acquisition Tax, Bond Discount & Auto Loan (`en/car-tax-installment`)**: VAT-excluded supply price (÷1.1) 7%/4% acquisition tax, EV 1.4M / compact 750k / multi-child relief, bond discount & monthly equal P&I loan
+  - Template: `https://minstar.github.io/haru-tools/en/car-tax-installment.html?vehicle_price={vehicle_price}&car_type={car_type}&bond_discount_pct={bond_discount_pct}&down_payment={down_payment}&loan_rate_pct={loan_rate_pct}&loan_months={loan_months}&extra_reg_fee={extra_reg_fee}&compare=1`
