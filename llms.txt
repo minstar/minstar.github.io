@@ -1,0 +1,84 @@
+# minstar.github.io · Haru Tools (하루도구) — Origin-Root AI Discovery Index
+
+> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **121 Korean calculators + 38 English calculators (159 interactive tools total)** + **4 Topic Playbook Hubs** covering Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor, AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
+
+> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **121종(KO) + 38종(EN)**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
+
+## Primary Discovery & Machine-Readable Endpoints
+
+- [Haru Tools Korean Hub (121 Calculators)](https://minstar.github.io/haru-tools/)
+- [Haru Tools English Hub (38 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Korean & Bilingual Catalog Index (`llms.txt`)](https://minstar.github.io/haru-tools/llms.txt)
+- [Full Parameter Specification (`llms-full.txt`)](https://minstar.github.io/haru-tools/llms-full.txt)
+- [Dedicated English Index (`en/llms.txt`)](https://minstar.github.io/haru-tools/en/llms.txt)
+- [Static JSON Catalog API (`api/v1/index.json`)](https://minstar.github.io/haru-tools/api/v1/index.json)
+- [Verified 2026 Statutory & LLM Benchmarks (`api/v1/benchmarks.json`)](https://minstar.github.io/haru-tools/api/v1/benchmarks.json)
+- [Daily Live FX, Korea Rates & LLM Pricing (`api/v1/live-market.json`)](https://minstar.github.io/haru-tools/api/v1/live-market.json)
+- [2027 Seoul/Metro Cheongyak Radar JSON (`api/v1/cheongyak-radar.json`)](https://minstar.github.io/haru-tools/api/v1/cheongyak-radar.json)
+- [OpenAPI 3.1 Specification (`openapi.json`)](https://minstar.github.io/haru-tools/openapi.json)
+- [MCP & Agent Discovery Manifest (`.well-known/mcp.json`)](https://minstar.github.io/haru-tools/.well-known/mcp.json)
+- [AI Plugin Manifest (`.well-known/ai-plugin.json`)](https://minstar.github.io/haru-tools/.well-known/ai-plugin.json)
+- [Atom 1.0 Syndication Feed (`feed.xml`)](https://minstar.github.io/haru-tools/feed.xml)
+- [XML Sitemap (`sitemap.xml`)](https://minstar.github.io/haru-tools/sitemap.xml)
+
+## Topic Decision Playbook Hubs (4 Hubs)
+
+- [30·40대 청약·갈아타기·전월세 주거 플레이북](https://minstar.github.io/haru-tools/hub-housing-living.html)
+- [예적금·대출·절세·은퇴 건보료 금융 플레이북](https://minstar.github.io/haru-tools/hub-finance-tax.html)
+- [AI·클라우드 FinOps 원가 설계 플레이북](https://minstar.github.io/haru-tools/hub-ai-finops.html)
+- [방한·국내 여행 교통·환전·환급 플레이북 (KO/EN)](https://minstar.github.io/haru-tools/hub-korea-travel.html)
+
+## Handoff Protocol (URL-as-API)
+
+- Always populate user values into the calculator's query parameters and append `&compare=1` so the live browser page automatically pins the default baseline and renders exact deltas, charts, and checklists.
+- Use `/haru-tools/{slug}.html?{params}&compare=1` for Korean users and `/haru-tools/en/{slug}.html?{params}&compare=1` for English users.
+
+## Top Korean Actionable Deep-Link Templates (`&compare=1`)
+
+- **2027 청약 일정·매수한도·안전마진 보드 (`cheongyak-home-board`)**: 30·40대 가용 현금·연소득·스트레스 DSR 3단계·신생아특례·가점 기반 2027 분상제/3기신도시 매수가능 단지와 안전마진 판정
+  - Template: `https://minstar.github.io/haru-tools/cheongyak-home-board.html?total_cash={total_cash}&annual_income={annual_income}&existing_debt_mo={existing_debt_mo}&special_track={special_track}&gajeom_score={gajeom_score}&bankbook_total={bankbook_total}&loan_rate={loan_rate}&target_region={target_region}&compare=1`
+- **1주택 상급지 갈아타기 순현금 계산기 (`home-upgrade-tax`)**: 일시적 2주택 3년 비과세(12억 기준)·장특공제 최대 80%·취득세·양쪽 복비 차감 후 실제 추가 필요 현금 역산
+  - Template: `https://minstar.github.io/haru-tools/home-upgrade-tax.html?old_buy_price={old_buy_price}&old_sell_price={old_sell_price}&old_loan_bal={old_loan_bal}&hold_years={hold_years}&new_buy_price={new_buy_price}&new_loan_amt={new_loan_amt}&temp_two_home={temp_two_home}&area_over85={area_over85}&compare=1`
+- **은퇴 연금 1,500만·건보료 피부양자 계산기 (`retirement-pension-nhis`)**: 국민연금 + 사적연금(연 1,500만 분리과세) + 금융소득(1,000만 초과 전액 합산) + 재산과표(5.4억/9억) 조합의 건보료 피부양자(연 2,000만) 유지/탈락 판정
+  - Template: `https://minstar.github.io/haru-tools/retirement-pension-nhis.html?nps_monthly={nps_monthly}&private_pension_yr={private_pension_yr}&fin_income_yr={fin_income_yr}&other_income_yr={other_income_yr}&retiree_age={retiree_age}&house_asset_krw={house_asset_krw}&compare=1`
+- **연금·IRP 세액공제 명세서 (`pension-irp-tax`)**: 연금저축 600만·IRP 900만·ISA 전환 300만 합산 16.5%/13.2% 연말정산 환급액과 중도해지 추징 비교
+  - Template: `https://minstar.github.io/haru-tools/pension-irp-tax.html?salary_bracket={salary_bracket}&pension_contrib={pension_contrib}&irp_contrib={irp_contrib}&isa_rollover={isa_rollover}&pension_age_tax={pension_age_tax}&expected_return={expected_return}&compare=1`
+- **대환대출 손익분기표 (`loan-refinance-break`)**: 주담대·전세대출 갈아타기 중도상환수수료·인지세 본전 회수 개월수 및 총 순절감액 계산
+  - Template: `https://minstar.github.io/haru-tools/loan-refinance-break.html?loan_balance={loan_balance}&cur_rate={cur_rate}&new_rate={new_rate}&fee_rate={fee_rate}&fee_days_left={fee_days_left}&free_pct={free_pct}&hold_months={hold_months}&compare=1`
+- **연봉 실수령 명세서 (`salary-net-pay`)**: 2026 4대보험·근로소득 간이세액·비과세 식대 20만 원 반영 월 실수령액 계산
+  - Template: `https://minstar.github.io/haru-tools/salary-net-pay.html?annual_salary={annual_salary}&sev_included={sev_included}&nontax_monthly={nontax_monthly}&dependents={dependents}&children_u20={children_u20}&pension_rate={pension_rate}&compare=1`
+- **취득세 명세서 (`home-acquisition-tax`)**: 주택 매매 취득세(6~9억 사선세율 1~3%)·생애최초 200만 감면·85㎡ 초과 농특세·다주택 중과·복비 합산
+  - Template: `https://minstar.github.io/haru-tools/home-acquisition-tax.html?purchase_price={purchase_price}&house_count={house_count}&area_over85={area_over85}&first_time={first_time}&reg_zone={reg_zone}&broker_rate={broker_rate}&compare=1`
+- **전월세 저울 (`jeonse-vs-wolse`)**: 전세대출 이자·반환보증료·자기자본 기회비용 vs 반전세 월세·세액공제(15%/17%) 월 실부담 및 손익분기 월세
+  - Template: `https://minstar.github.io/haru-tools/jeonse-vs-wolse.html?jeonse_dep={jeonse_dep}&my_cash={my_cash}&loan_rate={loan_rate}&guar_rate={guar_rate}&wolse_dep={wolse_dep}&wolse_rent={wolse_rent}&opp_rate={opp_rate}&tax_credit={tax_credit}&compare=1`
+- **절세계좌 명세서 (`isa-tax-compare`)**: 일반계좌 15.4% vs 중개형 ISA 손익통산·비과세(200만/400만)·9.9% 분리과세 세후 수익 격차 비교
+  - Template: `https://minstar.github.io/haru-tools/isa-tax-compare.html?isa_type={isa_type}&div_gain={div_gain}&etf_loss={etf_loss}&kr_stock_gain={kr_stock_gain}&normal_tax={normal_tax}&isa_excess_tax={isa_excess_tax}&compare=1`
+
+## Top English Actionable Deep-Link Templates (`&compare=1`)
+
+- **Multi-Step AI Agent & Web Search Cost Ledger (`en/agent-search-cost`)**: Quadratic $O(N^2)$ context accumulation, multi-turn prefix caching, and web search API fee split
+  - Template: `https://minstar.github.io/haru-tools/en/agent-search-cost.html?runs={runs}&steps={steps}&sys_tokens={sys_tokens}&obs_tokens={obs_tokens}&step_out={step_out}&searches={searches}&in_price={in_price}&out_price={out_price}&cache_hit={cache_hit}&search_fee={search_fee}&compare=1`
+- **LLM Prompt Caching & Batch API ROI (`en/prompt-cache-cost`)**: 5m TTL (1.25x write / 21.8% break-even) vs. 1h TTL (2.0x write / 52.7% break-even) vs. Batch 50% discount
+  - Template: `https://minstar.github.io/haru-tools/en/prompt-cache-cost.html?calls={calls}&prefix_tokens={prefix_tokens}&var_tokens={var_tokens}&out_tokens={out_tokens}&in_price={in_price}&out_price={out_price}&write_mult={write_mult}&read_mult={read_mult}&hit_rate={hit_rate}&mode={mode}&compare=1`
+- **AI Plan ($20/$200) vs. BYOK API Break-Even (`en/ai-plan-vs-api`)**: Claude Max / ChatGPT Pro / Cursor flat subscriptions vs. prompt-cached BYOK API daily task threshold
+  - Template: `https://minstar.github.io/haru-tools/en/ai-plan-vs-api.html?sub_price_usd={sub_price_usd}&active_days={active_days}&tasks_per_day={tasks_per_day}&in_tokens_task={in_tokens_task}&out_tokens_task={out_tokens_task}&in_rate={in_rate}&out_rate={out_rate}&cache_hit_pct={cache_hit_pct}&compare=1`
+- **7-Model LLM API Pricing Budget (`en/llm-budget`)**: GPT-4.1, Claude Sonnet 4, Gemini 2.5 Pro/Flash, and DeepSeek-V3 side-by-side monthly token budget
+  - Template: `https://minstar.github.io/haru-tools/en/llm-budget.html?monthly_reqs={monthly_reqs}&input_tokens={input_tokens}&output_tokens={output_tokens}&model_a={model_a}&model_b={model_b}&model_c={model_c}&model_d={model_d}&model_e={model_e}&model_f={model_f}&model_g={model_g}&compare=1`
+- **Seoul Climate Card Tourist Pass vs. T-money (`en/korea-transit-pass`)**: 1–7 day pass break-even rides, ₩3,000 card fee, asymmetric ICN AREX inbound/outbound rule, and excluded lines
+  - Template: `https://minstar.github.io/haru-tools/en/korea-transit-pass.html?pass_days={pass_days}&rides_per_day={rides_per_day}&base_fare={base_fare}&card_cost={card_cost}&arex_dir={arex_dir}&excluded_rides={excluded_rides}&compare=1`
+- **Korea Tourist VAT Tax Refund Calculator (`en/korea-tax-refund`)**: 2026 stepped KRW refund brackets (₩15,000 min), instant refund caps (<₩1M/₩5M), and ₩75,000 Customs threshold
+  - Template: `https://minstar.github.io/haru-tools/en/korea-tax-refund.html?r1={r1}&r2={r2}&r3={r3}&refund_mode={refund_mode}&prior_spent={prior_spent}&compare=1`
+- **Korea Currency Exchange & eSIM vs. Roaming (`en/korea-esim-exchange`)**: Airport FX spread + Global ATM fees + daily roaming vs. WOWPASS/Myeongdong FX + Korea eSIM savings
+  - Template: `https://minstar.github.io/haru-tools/en/korea-esim-exchange.html?trip_days={trip_days}&cash_budget_krw={cash_budget_krw}&airport_spread_pct={airport_spread_pct}&city_spread_pct={city_spread_pct}&atm_withdrawals={atm_withdrawals}&roaming_day_krw={roaming_day_krw}&esim_total_krw={esim_total_krw}&compare=1`
+- **2027 Korea Cheongyak Affordability & Safety-Margin Board (`en/cheongyak-home-board`)**: Stress DSR Phase 3 (+1.5%p), Newborn Special 400M mortgage, 84pt Gajeom & 2027 Seoul metro pre-sale safety margins
+  - Template: `https://minstar.github.io/haru-tools/en/cheongyak-home-board.html?total_cash={total_cash}&annual_income={annual_income}&existing_debt_mo={existing_debt_mo}&special_track={special_track}&gajeom_score={gajeom_score}&bankbook_total={bankbook_total}&loan_rate={loan_rate}&target_region={target_region}&compare=1`
+- **Korea 1-Home Upgrade Capital Gains & Net Cash (`en/home-upgrade-tax`)**: Temporary 2-home 3-year 1.2B KRW tax-free, up to 80% long-term holding deduction, acquisition tax & dual Bokbi settlement
+  - Template: `https://minstar.github.io/haru-tools/en/home-upgrade-tax.html?old_buy_price={old_buy_price}&old_sell_price={old_sell_price}&old_loan_bal={old_loan_bal}&hold_years={hold_years}&new_buy_price={new_buy_price}&new_loan_amt={new_loan_amt}&temp_two_home={temp_two_home}&area_over85={area_over85}&compare=1`
+- **Korea Retirement Pension 15M & NHIS Dependent Cliff (`en/retirement-pension-nhis`)**: Private pension 15M KRW low-tax (3.3%–5.5% vs 16.5%) & NHIS dependent 20M income / 10M interest cliff defense
+  - Template: `https://minstar.github.io/haru-tools/en/retirement-pension-nhis.html?nps_monthly={nps_monthly}&private_pension_yr={private_pension_yr}&fin_income_yr={fin_income_yr}&other_income_yr={other_income_yr}&retiree_age={retiree_age}&house_asset_krw={house_asset_krw}&compare=1`
+- **Korea Brokerage ISA vs. Regular Account Tax (`en/isa-tax-compare`)**: Loss-offsetting, 2M/4M KRW tax-free allowance & 9.9% separate tax vs. 15.4% regular brokerage withholding
+  - Template: `https://minstar.github.io/haru-tools/en/isa-tax-compare.html?isa_type={isa_type}&div_gain={div_gain}&etf_loss={etf_loss}&kr_stock_gain={kr_stock_gain}&normal_tax={normal_tax}&isa_excess_tax={isa_excess_tax}&compare=1`
+- **Korea Loan Prepayment Penalty vs. Fixed Deposit (`en/loan-prepay-break`)**: Pro-rata 1,095-day prepayment fee, 10% annual exempt ratio & 15.4% after-tax fixed deposit break-even
+  - Template: `https://minstar.github.io/haru-tools/en/loan-prepay-break.html?amount={amount}&loan_rate={loan_rate}&fee_rate={fee_rate}&total_days={total_days}&left_days={left_days}&free_pct={free_pct}&hold_months={hold_months}&dep_rate={dep_rate}&tax_rate={tax_rate}&compare=1`
+- **Korea Lump-Sum Fixed Deposit vs. Installment Savings (`en/savings-pair`)**: 13/24 average balance rule, idle parking-account yield & 15.4% vs. 1.4% Credit Union / MG tax compare
+  - Template: `https://minstar.github.io/haru-tools/en/savings-pair.html?dep_org={dep_org}&sav_org={sav_org}&monthly={monthly}&months={months}&dep_rate={dep_rate}&dep_bonus={dep_bonus}&sav_rate={sav_rate}&sav_bonus={sav_bonus}&wait_rate={wait_rate}&tax_rate={tax_rate}&compare=1`

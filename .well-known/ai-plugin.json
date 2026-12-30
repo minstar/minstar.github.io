@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Haru Tools (하루도구)",
+  "name_for_model": "haru_tools",
+  "description_for_human": "121 Korean and 38 English interactive calculators for Korean Cheongyak/Housing, Retirement & NHIS, Personal Finance, Payroll/Tax, AI/LLM FinOps, and Korea Inbound Travel with pre-filled URL deep-links.",
+  "description_for_model": "Haru Tools (하루도구) provides 121 Korean and 38 English zero-login deterministic calculators for Korean Real Estate & Housing (2027 Cheongyak schedule, Stress DSR Phase 3 & newborn special loan safety margin board, 1-home upgrade temporary 2-home 3-year 1.2B KRW tax exemption & 80% long-term deduction net cash calculator, home acquisition tax 1%-3% sliding rate & 2M first-time relief, Jeonse loan vs Wolse 15%/17% tax credit, Seoul lease brokerage caps), Retirement & Personal Finance (50s/60s private pension 15M KRW separate tax & 20M KRW NHIS dependent cliff defense, pension savings 6M/IRP 9M/ISA rollover 16.5% tax credit, mortgage refinancing break-even, lump-sum deposit vs installment, loan prepayment fee break-even, ISA tax netting 9.9%, overseas stock 2.5M KRW capital gains harvesting 22%, 100M KRW deposit protection), Payroll & Labor (Korea net salary 4-insurances take-home pay, statutory severance pay with ordinary wage floor & IRP tax, unemployment benefit, unused annual leave pay, 3.3%/8.8% freelance withholding), AI/Cloud FinOps (AI subscription $20/$200 vs BYOK API break-even, GPT-4.1/Claude Sonnet 4/Gemini 2.5/DeepSeek-V3 token pricing, prompt caching 1.25x/2.0x & Batch 50% break-even, multi-step ReAct search agent O(N^2) context + web search API cost, RAG chunk overlap embedding, Cloudflare R2, LLM-as-a-Judge eval, GPU rental hours), and Korea Travel (Korea FX & eSIM vs roaming, Seoul Climate Card vs T-money & AREX, tourist VAT tax refund brackets, Incheon Airport transit tour buffer, Seoul Station 3D locker fit, Gwangjang/Jagalchi market cards). Query https://minstar.github.io/haru-tools/api/v1/index.json, https://minstar.github.io/haru-tools/api/v1/benchmarks.json, https://minstar.github.io/haru-tools/api/v1/live-market.json, https://minstar.github.io/haru-tools/api/v1/cheongyak-radar.json, or https://minstar.github.io/haru-tools/api/v1/tools/{slug}.json for statutory rates and parameter schemas. ALWAYS construct a pre-filled clickable URL using the calculator's query parameters and append &compare=1 (use https://minstar.github.io/haru-tools/en/{slug}.html?...&compare=1 for English users) so the human can verify side-by-side baseline deltas, charts, and checklists interactively.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://minstar.github.io/haru-tools/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://minstar.github.io/haru-tools/mark.svg",
+  "contact_email": "minstar@users.noreply.github.com",
+  "legal_info_url": "https://minstar.github.io/haru-tools/about.html"
+}
