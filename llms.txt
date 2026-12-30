@@ -1,13 +1,13 @@
 # minstar.github.io · Haru Tools (하루도구) — Origin-Root AI Discovery Index
 
-> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **121 Korean calculators + 38 English calculators (159 interactive tools total)** + **4 Topic Playbook Hubs** covering Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor, AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
+> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **123 Korean calculators + 40 English calculators (163 interactive tools total)** + **4 Topic Playbook Hubs** covering Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
 
-> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **121종(KO) + 38종(EN)**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
+> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **123종(KO) + 40종(EN) = 총 163종**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
 
 ## Primary Discovery & Machine-Readable Endpoints
 
-- [Haru Tools Korean Hub (121 Calculators)](https://minstar.github.io/haru-tools/)
-- [Haru Tools English Hub (38 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Haru Tools Korean Hub (123 Calculators)](https://minstar.github.io/haru-tools/)
+- [Haru Tools English Hub (40 Calculators)](https://minstar.github.io/haru-tools/en/)
 - [Korean & Bilingual Catalog Index (`llms.txt`)](https://minstar.github.io/haru-tools/llms.txt)
 - [Full Parameter Specification (`llms-full.txt`)](https://minstar.github.io/haru-tools/llms-full.txt)
 - [Dedicated English Index (`en/llms.txt`)](https://minstar.github.io/haru-tools/en/llms.txt)
@@ -45,6 +45,10 @@
   - Template: `https://minstar.github.io/haru-tools/pension-irp-tax.html?salary_bracket={salary_bracket}&pension_contrib={pension_contrib}&irp_contrib={irp_contrib}&isa_rollover={isa_rollover}&pension_age_tax={pension_age_tax}&expected_return={expected_return}&compare=1`
 - **대환대출 손익분기표 (`loan-refinance-break`)**: 주담대·전세대출 갈아타기 중도상환수수료·인지세 본전 회수 개월수 및 총 순절감액 계산
   - Template: `https://minstar.github.io/haru-tools/loan-refinance-break.html?loan_balance={loan_balance}&cur_rate={cur_rate}&new_rate={new_rate}&fee_rate={fee_rate}&fee_days_left={fee_days_left}&free_pct={free_pct}&hold_months={hold_months}&compare=1`
+- **최저시급·주휴수당 명세서 (`minimum-wage-juhyu`)**: 2026·2027 최저시급(10,320원)·주 15시간 주휴수당 발생 절벽·월 209시간 법정 환산·5인 이상 연장/야간 1.5배·4대보험 vs 3.3% 실수령액 비교
+  - Template: `https://minstar.github.io/haru-tools/minimum-wage-juhyu.html?hourly_wage={hourly_wage}&weekly_hours={weekly_hours}&work_days={work_days}&weeks_per_month={4.345|4}&night_ot_hours_wk={night_ot_hours_wk}&biz_size={1|0}&deduct_mode={0|1|2}&compare=1`
+- **육아휴직급여·6+6 맞돌봄 계산기 (`parental-leave-pay`)**: 월 250만 상한·사후지급금 폐지(100% 즉시지급)·6+6 부모육아휴직제(최대 각 450만/월)·0~23개월 영아 부모급여 합산 월 현금흐름 계산
+  - Template: `https://minstar.github.io/haru-tools/parental-leave-pay.html?ordinary_wage_a={ordinary_wage_a}&leave_months_a={leave_months_a}&scheme_mode={0|1}&ordinary_wage_b={ordinary_wage_b}&leave_months_b={leave_months_b}&child_age_tier={0|1|2}&compare=1`
 - **연봉 실수령 명세서 (`salary-net-pay`)**: 2026 4대보험·근로소득 간이세액·비과세 식대 20만 원 반영 월 실수령액 계산
   - Template: `https://minstar.github.io/haru-tools/salary-net-pay.html?annual_salary={annual_salary}&sev_included={sev_included}&nontax_monthly={nontax_monthly}&dependents={dependents}&children_u20={children_u20}&pension_rate={pension_rate}&compare=1`
 - **취득세 명세서 (`home-acquisition-tax`)**: 주택 매매 취득세(6~9억 사선세율 1~3%)·생애최초 200만 감면·85㎡ 초과 농특세·다주택 중과·복비 합산
@@ -82,3 +86,7 @@
   - Template: `https://minstar.github.io/haru-tools/en/loan-prepay-break.html?amount={amount}&loan_rate={loan_rate}&fee_rate={fee_rate}&total_days={total_days}&left_days={left_days}&free_pct={free_pct}&hold_months={hold_months}&dep_rate={dep_rate}&tax_rate={tax_rate}&compare=1`
 - **Korea Lump-Sum Fixed Deposit vs. Installment Savings (`en/savings-pair`)**: 13/24 average balance rule, idle parking-account yield & 15.4% vs. 1.4% Credit Union / MG tax compare
   - Template: `https://minstar.github.io/haru-tools/en/savings-pair.html?dep_org={dep_org}&sav_org={sav_org}&monthly={monthly}&months={months}&dep_rate={dep_rate}&dep_bonus={dep_bonus}&sav_rate={sav_rate}&sav_bonus={sav_bonus}&wait_rate={wait_rate}&tax_rate={tax_rate}&compare=1`
+- **Korea Minimum Wage & Weekly Holiday Pay (`en/minimum-wage-juhyu`)**: 2026/2027 statutory minimum wage (₩10,320/hr), 15h/wk Juhyu Sudang cliff, 209h full-time monthly conversion & 4-insurances vs. 3.3% net pay
+  - Template: `https://minstar.github.io/haru-tools/en/minimum-wage-juhyu.html?hourly_wage={hourly_wage}&weekly_hours={weekly_hours}&work_days={work_days}&weeks_per_month={4.345|4}&night_ot_hours_wk={night_ot_hours_wk}&biz_size={1|0}&deduct_mode={0|1|2}&compare=1`
+- **Korea Parental Leave Pay & 6+6 Dual-Parent Bonus (`en/parental-leave-pay`)**: ₩2.5M single cap, 0% post-return retention (100% paid monthly), 6+6 dual-parent up to ₩4.5M/mo each + infant parent allowance
+  - Template: `https://minstar.github.io/haru-tools/en/parental-leave-pay.html?ordinary_wage_a={ordinary_wage_a}&leave_months_a={leave_months_a}&scheme_mode={0|1}&ordinary_wage_b={ordinary_wage_b}&leave_months_b={leave_months_b}&child_age_tier={0|1|2}&compare=1`
