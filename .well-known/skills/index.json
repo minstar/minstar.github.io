@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "version": "1.7.0",
+  "verified_at": "2026-12-30",
+  "publisher": "Minbyul Jeong · Haru Tools",
+  "homepage": "https://minstar.github.io/haru-tools/",
+  "repository": "https://github.com/minstar/haru-tools",
+  "remote_mcp_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
+  "agent_card": "https://minstar.github.io/haru-tools/.well-known/agent-card.json",
+  "catalog_counts": {
+    "korean_calculators": 130,
+    "english_calculators": 47,
+    "total_calculators": 177,
+    "playbook_hubs": 7,
+    "korean_hubs": 4,
+    "english_hubs": 3
+  },
+  "handoff_protocol": {
+    "compare_flag": "compare=1",
+    "tool_anchor": "#tool",
+    "ko_template": "https://minstar.github.io/haru-tools/{slug}.html?{params}&compare=1#tool",
+    "en_template": "https://minstar.github.io/haru-tools/en/{slug}.html?{params}&compare=1#tool"
+  },
+  "skills": [
+    {
+      "name": "haru-tools",
+      "title": "Haru Tools (하루도구) — Full Bilingual Calculators & URL-as-API Handoff Skill",
+      "description": "Master skill covering all 130 Korean + 47 English (177 total) deterministic calculators and 7 Topic Playbook Hubs: 2026-2027 Korean Year-End Tax Refund, Marriage & Childbirth 300M Gift Tax, Mortgage Stress DSR 40%, NPS Early vs Delayed Pension, Car Acquisition Tax & Installment, 2027 Cheongyak & 1-Home Upgrade Tax, Retirement Pension & NHIS 20M Cliff, ETF Dividend Compound & ISA, Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6, AI/Cloud FinOps, and South Korea Inbound Travel.",
+      "version": "1.7.0",
+      "files": [
+        "SKILL.md"
+      ],
+      "repository_path": "skills/haru-tools/SKILL.md",
+      "skill_md_url": "https://raw.githubusercontent.com/minstar/haru-tools/main/skills/haru-tools/SKILL.md",
+      "install_command": "npx skills add minstar/haru-tools --skill haru-tools",
+      "remote_mcp_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "playbook_hubs": [
+        "https://minstar.github.io/haru-tools/hub-finance-tax.html",
+        "https://minstar.github.io/haru-tools/hub-housing-living.html",
+        "https://minstar.github.io/haru-tools/hub-ai-finops.html",
+        "https://minstar.github.io/haru-tools/hub-korea-travel.html",
+        "https://minstar.github.io/haru-tools/en/hub-korea-tax-finance.html",
+        "https://minstar.github.io/haru-tools/en/hub-ai-finops.html",
+        "https://minstar.github.io/haru-tools/en/hub-korea-travel.html"
+      ],
+      "tags": [
+        "korea-finance",
+        "korea-tax",
+        "housing",
+        "retirement",
+        "payroll",
+        "etf-dividend",
+        "ai-finops",
+        "korea-travel",
+        "url-as-api"
+      ]
+    },
+    {
+      "name": "llm-finops-calculator",
+      "title": "AI, Voice, Reasoning & Cloud FinOps Calculator Skill",
+      "description": "Specialized FinOps skill for Realtime Voice API audio tokens, Reasoning Model hidden thinking-token multipliers, Anthropic/OpenAI Prompt Caching 5m (1.25x) vs 1h (2.0x) TTL and Batch API 50% break-even, Multi-Step ReAct Search Agent quadratic O(N^2) context + search API unit economics, $20/$200 AI subscription vs cached BYOK API break-even, 7-model LLM budgets, RAG chunk overlap embeddings, LLM-as-a-Judge eval, GPU hours, and Cloudflare R2.",
+      "version": "1.7.0",
+      "files": [
+        "SKILL.md"
+      ],
+      "repository_path": "skills/llm-finops-calculator/SKILL.md",
+      "skill_md_url": "https://raw.githubusercontent.com/minstar/haru-tools/main/skills/llm-finops-calculator/SKILL.md",
+      "install_command": "npx skills add minstar/haru-tools --skill llm-finops-calculator",
+      "remote_mcp_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
+      "languages": [
+        "en",
+        "ko"
+      ],
+      "playbook_hubs": [
+        "https://minstar.github.io/haru-tools/en/hub-ai-finops.html",
+        "https://minstar.github.io/haru-tools/hub-ai-finops.html"
+      ],
+      "tags": [
+        "ai-finops",
+        "voice-api",
+        "reasoning-tokens",
+        "prompt-caching",
+        "ai-agents",
+        "llm-pricing",
+        "rag",
+        "gpu",
+        "cloudflare-r2"
+      ]
+    },
+    {
+      "name": "korea-travel-calculator",
+      "title": "South Korea Inbound Travel Cost & Hangul Vendor Show-Card Skill",
+      "description": "Specialized South Korea travel skill covering Seoul Climate Card Tourist Pass vs T-money and asymmetric ICN AREX inbound/outbound rules, 2026 Korea Tourist VAT Tax Refund step-brackets and instant refund caps, Airport FX & roaming vs Myeongdong/WOWPASS & eSIM, Incheon Airport free transit tour timing, Seoul Station 3D luggage locker fit, Gwangjang Market street-food/allergy Hangul show-cards, Busan Jagalchi live seafood splits, and Haeundae Sky Capsule.",
+      "version": "1.7.0",
+      "files": [
+        "SKILL.md"
+      ],
+      "repository_path": "skills/korea-travel-calculator/SKILL.md",
+      "skill_md_url": "https://raw.githubusercontent.com/minstar/haru-tools/main/skills/korea-travel-calculator/SKILL.md",
+      "install_command": "npx skills add minstar/haru-tools --skill korea-travel-calculator",
+      "remote_mcp_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
+      "languages": [
+        "en",
+        "ko"
+      ],
+      "playbook_hubs": [
+        "https://minstar.github.io/haru-tools/en/hub-korea-travel.html",
+        "https://minstar.github.io/haru-tools/hub-korea-travel.html"
+      ],
+      "tags": [
+        "korea-travel",
+        "seoul-climate-card",
+        "arex",
+        "vat-tax-refund",
+        "esim",
+        "incheon-airport",
+        "gwangjang-market",
+        "busan"
+      ]
+    }
+  ]
+}

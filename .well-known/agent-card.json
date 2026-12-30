@@ -1,0 +1,138 @@
+{
+  "protocolVersion": "0.3.0",
+  "schemaVersion": "1.0",
+  "name": "Haru Tools (하루도구) — Bilingual Interactive Calculators & Benchmarks Agent",
+  "description": "Zero-login bilingual suite of 130 Korean + 47 English (177 total) interactive calculators and 7 Topic Playbook Hubs (4 KO + 3 EN) with URL-as-API pre-filled deep-links (?param=val&compare=1#tool), verified 2026-2027 Korean tax/housing/retirement/payroll/auto benchmarks, AI & Cloud FinOps (Realtime Voice, Reasoning Thinking Tokens, Prompt Caching, Agents, LLM Budgets), and South Korea Inbound Travel.",
+  "url": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
+  "documentationUrl": "https://minstar.github.io/haru-tools/llms.txt",
+  "version": "1.7.0",
+  "iconUrl": "https://minstar.github.io/haru-tools/mark.svg",
+  "provider": {
+    "organization": "Minbyul Jeong · Haru Tools",
+    "url": "https://minstar.github.io/haru-tools/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "authentication": {
+    "schemes": [
+      "none"
+    ]
+  },
+  "supportedInterfaces": [
+    {
+      "protocol": "mcp-streamable-http",
+      "url": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp"
+    },
+    {
+      "protocol": "openapi-3.1",
+      "url": "https://minstar.github.io/haru-tools/openapi.json"
+    },
+    {
+      "protocol": "url-as-api",
+      "url": "https://minstar.github.io/haru-tools/{slug}.html?{params}&compare=1#tool"
+    }
+  ],
+  "skills": [
+    {
+      "id": "korea-finance-tax-housing",
+      "name": "Korea Finance, Tax, Housing, Retirement, Payroll & Auto Benchmarks (2026-2027)",
+      "description": "Verified 2026-2027 Korean statutory calculators covering Year-End Tax Refund (25% card threshold), Marriage & Childbirth 300M KRW Gift Tax deduction, Mortgage Stress DSR Phase 3 (40% cap), 2027 Seoul/Metro Cheongyak safety margins, 1-home upgrade 1.2B tax exemption, NPS Early (-30%) vs Delayed (+36%) pension break-even, Retirement private pension 15M & NHIS 20M dependent cliff, ETF Dividend Compound & ISA/Pension 9.9%/16.5% tax shelters, Minimum Wage (10,320 KRW) & Weekly Holiday Pay, Parental Leave 6+6 (4.5M cap), and Car Acquisition Tax & Installment.",
+      "tags": [
+        "korea-finance",
+        "korea-tax",
+        "year-end-tax",
+        "gift-tax",
+        "mortgage-dsr",
+        "cheongyak",
+        "nps-pension",
+        "nhis",
+        "etf-dividend",
+        "isa",
+        "payroll",
+        "car-tax"
+      ],
+      "examples": [
+        "Calculate 2026 Korean Year-End Tax Refund for a 75M KRW salary with 18M credit card and 8M debit card spend",
+        "Compare Korea NPS early (-30%) vs delayed (+36%) pension break-even crossover age and NHIS 20M dependent cliff",
+        "Simulate 2026 Korean Marriage & Childbirth 300M KRW gift tax deduction with 10-year prior gift aggregation",
+        "Project 15-year ETF monthly dividend compounding with DRIP in Korean Brokerage ISA vs regular 15.4% account"
+      ],
+      "handoffUrl": "https://minstar.github.io/haru-tools/en/hub-korea-tax-finance.html"
+    },
+    {
+      "id": "ai-cloud-finops",
+      "name": "AI, LLM & Cloud FinOps Unit Economics",
+      "description": "Deterministic December 2026 AI engineering unit-cost calculators for Realtime Voice API audio tokens and Reasoning Model hidden thinking-token multipliers (o3, Claude extended thinking, Gemini 2.5 thinking), Prompt Caching 5m (1.25x) vs 1h (2.0x) TTL and Batch 50% ROI, Multi-Step ReAct Agent O(N^2) context + Web Search API ledgers, $20/$200 AI subscription vs BYOK API break-even, 7-model LLM pricing budgets, RAG chunk overlap embedding, LLM-as-a-Judge eval, GPU hours, and Cloudflare R2.",
+      "tags": [
+        "ai-finops",
+        "llm-pricing",
+        "voice-api",
+        "reasoning-tokens",
+        "prompt-caching",
+        "ai-agents",
+        "rag",
+        "gpu",
+        "cloudflare-r2"
+      ],
+      "examples": [
+        "Compare Realtime Voice API audio token cost vs reasoning model hidden thinking-token multipliers per 1,000 sessions",
+        "Compute Anthropic 5m (1.25x) vs 1h (2.0x) prompt caching break-even hit rate against Batch API 50% discount",
+        "Estimate monthly cost of 10,000 10-step ReAct web search agent runs under quadratic O(N^2) context accumulation",
+        "Calculate daily task break-even for Claude Max $200 or ChatGPT Pro subscription vs cached BYOK API"
+      ],
+      "handoffUrl": "https://minstar.github.io/haru-tools/en/hub-ai-finops.html"
+    },
+    {
+      "id": "korea-inbound-travel",
+      "name": "South Korea Inbound Travel Costs & Hangul Vendor Cards",
+      "description": "Verified 2026 KRW travel calculators and full-screen Korean Hangul vendor/staff show-cards for Seoul Climate Card Tourist Pass vs T-money & asymmetric ICN AREX inbound/outbound rules, Tourist VAT Tax Refund stepped brackets (15,000 KRW min / 1M instant cap), Currency Exchange & eSIM vs roaming, Incheon Airport free transit tour layover timing, Seoul Station 3D luggage locker fit, Gwangjang Market street-food & allergy cards, Busan Jagalchi live seafood bill split, and Haeundae Sky Capsule.",
+      "tags": [
+        "korea-travel",
+        "seoul-climate-card",
+        "arex",
+        "vat-tax-refund",
+        "esim",
+        "incheon-airport",
+        "gwangjang-market",
+        "busan"
+      ],
+      "examples": [
+        "Compare 5-day Seoul Climate Card Tourist Pass vs T-money including Incheon Airport AREX inbound and outbound rules",
+        "Calculate 2026 Korea Tourist VAT refund on receipts of 45,000 KRW, 120,000 KRW, and 380,000 KRW",
+        "Compare Incheon Airport FX + carrier roaming vs Myeongdong money changer / WOWPASS + Korea eSIM for 7 days"
+      ],
+      "handoffUrl": "https://minstar.github.io/haru-tools/en/hub-korea-travel.html"
+    },
+    {
+      "id": "url-as-api-handoff",
+      "name": "URL-as-API Pre-Filled Interactive Handoff & Baseline Diff",
+      "description": "Construct deterministic, zero-login pre-filled calculator deep-links (?param=val&compare=1#tool) across all 130 Korean and 47 English simulators, query static CORS-enabled JSON parameter schemas (/api/v1/tools/{slug}.json) and verified statutory/market benchmarks (/api/v1/benchmarks.json, /api/v1/live-market.json), and land users directly on #tool with pinned baseline comparison deltas.",
+      "tags": [
+        "url-as-api",
+        "deeplink",
+        "mcp",
+        "webmcp",
+        "openapi",
+        "benchmarks",
+        "bilingual"
+      ],
+      "examples": [
+        "Search Haru Tools calculators matching 'mortgage dsr' and build a pre-filled &compare=1#tool deep-link",
+        "Fetch verified December 2026 Korean statutory and LLM pricing benchmarks from /api/v1/benchmarks.json",
+        "Generate an English or Korean interactive comparison link with pinned baseline deltas and sensitivity charts"
+      ],
+      "handoffUrl": "https://minstar.github.io/haru-tools/llms.txt"
+    }
+  ]
+}

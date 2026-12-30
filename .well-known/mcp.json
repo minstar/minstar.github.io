@@ -2,53 +2,59 @@
   "schema_version": "1.0",
   "name": "haru-tools",
   "display_name": "Haru Tools (하루도구) - URL-as-API Calculators & Statutory Benchmarks",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "verified_at": "2026-12-30",
-  "description": "Zero-backend bilingual (128 KO / 45 EN) calculators and statutory benchmarks for Korean 2026/2027 Year-End Tax Refund, Marriage 300M Gift Tax, Mortgage Stress DSR 40%, NPS Early/Delayed Pension, Car Acquisition Tax & Installment, 2027 Cheongyak & Stress DSR 3, 1-home upgrade tax, retirement private pension & NHIS dependent cliff, personal finance, payroll/minimum wage & weekly holiday pay/parental leave 6+6/severance/tax, Seoul housing, AI/Cloud FinOps (GPT-4.1, Claude Sonnet 4, Gemini 2.5, DeepSeek-V3), and Korea Inbound Travel. Exposes a zero-install remote Streamable HTTP MCP endpoint, a local stdio MCP server (mcp-server/), CLI Agent Skills (skills/), in-browser WebMCP tools (navigator.modelContext), and CORS-enabled JSON endpoints (/api/v1/).",
+  "description": "Zero-backend bilingual (130 KO / 47 EN, 177 total) calculators, 7 Topic Playbook Hubs (4 KO + 3 EN), and statutory benchmarks for Korean 2026/2027 Year-End Tax Refund, Marriage 300M Gift Tax, Mortgage Stress DSR 40%, NPS Early/Delayed Pension, Car Acquisition Tax & Installment, ETF Dividend Compounding & ISA/Pension Tax Shelters, 2027 Cheongyak & Stress DSR 3, 1-home upgrade tax, retirement private pension & NHIS dependent cliff, personal finance, payroll/minimum wage & weekly holiday pay/parental leave 6+6/severance/tax, Seoul housing, AI/Cloud FinOps (Realtime Voice API, Reasoning Thinking Tokens, GPT-4.1, Claude Sonnet 4, Gemini 2.5, DeepSeek-V3, Prompt Caching, Agents), and Korea Inbound Travel. Exposes a zero-install remote Streamable HTTP MCP endpoint, Linux Foundation A2A Agent Card (.well-known/agent-card.json), Modular Skills Index (.well-known/skills/index.json), a local stdio MCP server (mcp-server/), CLI Agent Skills (skills/), in-browser WebMCP tools (navigator.modelContext), and CORS-enabled JSON endpoints (/api/v1/).",
   "homepage": "https://minstar.github.io/haru-tools/",
   "repository": "https://github.com/minstar/haru-tools",
   "mcp_server": {
-            "path": "mcp-server/",
-            "repository_url": "https://github.com/minstar/haru-tools/tree/main/mcp-server",
-            "transport": "stdio",
-            "runtime": "node",
-            "remote_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
-            "remote_transport": "streamable-http"
-          },
+    "path": "mcp-server/",
+    "repository_url": "https://github.com/minstar/haru-tools/tree/main/mcp-server",
+    "transport": "stdio",
+    "runtime": "node",
+    "remote_endpoint": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
+    "remote_transport": "streamable-http"
+  },
   "skills": {
-          "path": "skills/",
-          "repository_url": "https://github.com/minstar/haru-tools/tree/main/skills",
-          "targets": [
-                  "Claude Code",
-                  "Codex",
-                  "Cursor",
-                  "Windsurf",
-                  "Cline",
-                  "Antigravity"
-                ]
-        },
+    "path": "skills/",
+    "repository_url": "https://github.com/minstar/haru-tools/tree/main/skills",
+    "targets": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "Cline",
+      "Antigravity"
+    ]
+  },
   "webmcp": {
-          "enabled": true,
-          "browser_api": "navigator.modelContext",
-          "tool_pattern": "calculate_{slug}"
-        },
+    "enabled": true,
+    "browser_api": "navigator.modelContext",
+    "tool_pattern": "calculate_{slug}"
+  },
   "discovery": {
-           "api_index": "https://minstar.github.io/haru-tools/api/v1/index.json",
-           "benchmarks": "https://minstar.github.io/haru-tools/api/v1/benchmarks.json",
-           "live_market": "https://minstar.github.io/haru-tools/api/v1/live-market.json",
-           "cheongyak_radar": "https://minstar.github.io/haru-tools/api/v1/cheongyak-radar.json",
-           "tool_template": "https://minstar.github.io/haru-tools/api/v1/tools/{slug}.json",
-           "llms_txt": "https://minstar.github.io/haru-tools/llms.txt",
-           "llms_full_txt": "https://minstar.github.io/haru-tools/llms-full.txt",
-           "en_llms_txt": "https://minstar.github.io/haru-tools/en/llms.txt",
-           "openapi_json": "https://minstar.github.io/haru-tools/openapi.json",
-           "ai_plugin_json": "https://minstar.github.io/haru-tools/.well-known/ai-plugin.json",
-           "atom_feed": "https://minstar.github.io/haru-tools/feed.xml",
-           "json_feed": "https://minstar.github.io/haru-tools/feed.json"
-         },
+    "api_index": "https://minstar.github.io/haru-tools/api/v1/index.json",
+    "benchmarks": "https://minstar.github.io/haru-tools/api/v1/benchmarks.json",
+    "live_market": "https://minstar.github.io/haru-tools/api/v1/live-market.json",
+    "cheongyak_radar": "https://minstar.github.io/haru-tools/api/v1/cheongyak-radar.json",
+    "tool_template": "https://minstar.github.io/haru-tools/api/v1/tools/{slug}.json",
+    "llms_txt": "https://minstar.github.io/haru-tools/llms.txt",
+    "llms_full_txt": "https://minstar.github.io/haru-tools/llms-full.txt",
+    "en_llms_txt": "https://minstar.github.io/haru-tools/en/llms.txt",
+    "openapi_json": "https://minstar.github.io/haru-tools/openapi.json",
+    "ai_plugin_json": "https://minstar.github.io/haru-tools/.well-known/ai-plugin.json",
+    "agent_card": "https://minstar.github.io/haru-tools/.well-known/agent-card.json",
+    "skills_index": "https://minstar.github.io/haru-tools/.well-known/skills/index.json",
+    "en_hub_ai_finops": "https://minstar.github.io/haru-tools/en/hub-ai-finops.html",
+    "en_hub_korea_tax_finance": "https://minstar.github.io/haru-tools/en/hub-korea-tax-finance.html",
+    "en_hub_korea_travel": "https://minstar.github.io/haru-tools/en/hub-korea-travel.html",
+    "atom_feed": "https://minstar.github.io/haru-tools/feed.xml",
+    "json_feed": "https://minstar.github.io/haru-tools/feed.json"
+  },
   "handoff_protocol": {
-               "compare_flag": "compare=1",
-               "ko_template": "https://minstar.github.io/haru-tools/{slug}.html?{params}&compare=1",
-               "en_template": "https://minstar.github.io/haru-tools/en/{slug}.html?{params}&compare=1"
-             }
+    "compare_flag": "compare=1",
+    "tool_anchor": "#tool",
+    "ko_template": "https://minstar.github.io/haru-tools/{slug}.html?{params}&compare=1#tool",
+    "en_template": "https://minstar.github.io/haru-tools/en/{slug}.html?{params}&compare=1#tool"
+  }
 }
