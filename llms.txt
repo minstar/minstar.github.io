@@ -1,13 +1,14 @@
 # minstar.github.io · Haru Tools (하루도구) — Origin-Root AI Discovery Index
 
-> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **123 Korean calculators + 40 English calculators (163 interactive tools total)** + **4 Topic Playbook Hubs** covering Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
+> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **125 Korean calculators + 42 English calculators (167 interactive tools total)** + **4 Topic Playbook Hubs** covering 2026–2027 Korean Year-End Tax Refund & Mortgage Stress DSR, Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), AI/LLM FinOps, and South Korea Inbound Travel. (Verified: 2026-12-30)
 
-> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **123종(KO) + 40종(EN) = 총 163종**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
+> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 2026·2027 연말정산 카드 25% 황금비율·환급액, 주택담보대출 원리금균등·원금균등·체증식·스트레스 DSR 40% 한도, 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA, AI/LLM FinOps 원가 및 방한 외국인 여행 계산기 **125종(KO) + 42종(EN) = 총 167종**을 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필 및 `&compare=1` 기준안 대조를 지원합니다.
 
 ## Primary Discovery & Machine-Readable Endpoints
 
-- [Haru Tools Korean Hub (123 Calculators)](https://minstar.github.io/haru-tools/)
-- [Haru Tools English Hub (40 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Haru Tools Korean Hub (125 Calculators)](https://minstar.github.io/haru-tools/)
+- [Haru Tools English Hub (42 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Live Remote Streamable-HTTP MCP Endpoint](https://haru-tools-telemetry.minstar-haru.workers.dev/mcp)
 - [Korean & Bilingual Catalog Index (`llms.txt`)](https://minstar.github.io/haru-tools/llms.txt)
 - [Full Parameter Specification (`llms-full.txt`)](https://minstar.github.io/haru-tools/llms-full.txt)
 - [Dedicated English Index (`en/llms.txt`)](https://minstar.github.io/haru-tools/en/llms.txt)
@@ -34,6 +35,11 @@
 - Use `/haru-tools/{slug}.html?{params}&compare=1` for Korean users and `/haru-tools/en/{slug}.html?{params}&compare=1` for English users.
 
 ## Top Korean Actionable Deep-Link Templates (`&compare=1`)
+
+- **2026·2027 연말정산 카드 25% 환급액 계산기 (`year-end-tax-refund`)**: 총급여 25% 최저사용금액 문턱(신용카드 15% 우선 차감)·체크카드 30%·전통시장/대중교통 40% 추가한도 및 연금/IRP 세액공제 합산 환급액·황금비율 코칭
+  - Template: `https://minstar.github.io/haru-tools/year-end-tax-refund.html?annual_salary={annual_salary}&credit_spend={credit_spend}&debit_cash_spend={debit_cash_spend}&market_transit_spend={market_transit_spend}&pension_irp_paid={pension_irp_paid}&marginal_tax_bracket={marginal_tax_bracket}&compare=1`
+- **2026·2027 주택담보대출 상환액·스트레스 DSR 40% 계산기 (`mortgage-dsr-schedule`)**: 원리금균등·원금균등·체증식 월 상환액·총이자 절감액 비교 및 수도권 스트레스 DSR 3단계(+1.5%p) 40% 대출한도 판정
+  - Template: `https://minstar.github.io/haru-tools/mortgage-dsr-schedule.html?loan_amount={loan_amount}&annual_rate={annual_rate}&loan_years={loan_years}&grace_months={grace_months}&annual_income={annual_income}&stress_add_rate={stress_add_rate}&other_debt_annual={other_debt_annual}&compare=1`
 
 - **2027 청약 일정·매수한도·안전마진 보드 (`cheongyak-home-board`)**: 30·40대 가용 현금·연소득·스트레스 DSR 3단계·신생아특례·가점 기반 2027 분상제/3기신도시 매수가능 단지와 안전마진 판정
   - Template: `https://minstar.github.io/haru-tools/cheongyak-home-board.html?total_cash={total_cash}&annual_income={annual_income}&existing_debt_mo={existing_debt_mo}&special_track={special_track}&gajeom_score={gajeom_score}&bankbook_total={bankbook_total}&loan_rate={loan_rate}&target_region={target_region}&compare=1`
