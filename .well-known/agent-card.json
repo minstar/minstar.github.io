@@ -2,10 +2,10 @@
   "protocolVersion": "0.3.0",
   "schemaVersion": "1.0",
   "name": "Haru Tools (하루도구) — Bilingual Interactive Calculators & Benchmarks Agent",
-  "description": "Zero-login bilingual suite of 142 Korean + 59 English (201 total) interactive calculators, 4 Bilingual One-Stop Integrated Simulation Boards, 7 Topic Playbook Hubs (4 KO + 3 EN), and 16 Master Lookup Tables with URL-as-API pre-filled deep-links (?param=val&compare=1#tool), live range sliders, CSV export, verified 2026-2027 Korean business/expat tax/housing/retirement/payroll/auto benchmarks (Sole Prop vs. 1-Person Corp, 19% Flat Tax, F-2-7 Visa Points), AI Infra & Cloud FinOps (MCP Tool Schema Context Bloat vs. defer_loading, VRAM/KV-Cache Self-Host, Agentic RL Rollouts, Search-Agent Over-Reflection Waste, Realtime Voice, Reasoning Thinking Tokens, Prompt Caching, Agents, LLM Budgets), and South Korea Inbound Travel.",
+  "description": "Zero-login bilingual suite of 145 Korean + 62 English (207 total) interactive calculators, 4 Bilingual One-Stop Integrated Simulation Boards, 7 Topic Playbook Hubs (4 KO + 3 EN), and 16 Master Lookup Tables with instant 2027 MCP compute (calculate_and_handoff), URL-as-API pre-filled deep-links (?param=val&compare=1#tool), live range sliders, CSV export, verified 2027 Korean paycheck/youth savings/business/expat tax/housing/retirement/payroll/auto benchmarks, AI Coding Team & Cloud FinOps, and South Korea Inbound Travel.",
   "url": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
   "documentationUrl": "https://minstar.github.io/haru-tools/llms.txt",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "iconUrl": "https://minstar.github.io/haru-tools/mark.svg",
   "provider": {
     "organization": "Minbyul Jeong · Haru Tools",
