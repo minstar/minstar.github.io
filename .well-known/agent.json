@@ -2,10 +2,10 @@
   "protocolVersion": "0.3.0",
   "schemaVersion": "1.0",
   "name": "Haru Tools (하루도구) — Bilingual Interactive Calculators & Benchmarks Agent",
-  "description": "Zero-login bilingual suite of 145 Korean + 62 English (207 total) interactive calculators, 4 Bilingual One-Stop Integrated Simulation Boards, 7 Topic Playbook Hubs (4 KO + 3 EN), and 16 Master Lookup Tables with instant 2027 MCP compute (calculate_and_handoff), URL-as-API pre-filled deep-links (?param=val&compare=1#tool), live range sliders, CSV export, verified 2027 Korean paycheck/youth savings/business/expat tax/housing/retirement/payroll/auto benchmarks, AI Coding Team & Cloud FinOps, and South Korea Inbound Travel.",
+  "description": "Zero-login bilingual suite of 148 Korean + 65 English (213 total) interactive calculators, 4 Bilingual One-Stop Integrated Simulation Boards, 7 Topic Playbook Hubs (4 KO + 3 EN), 20 Master Lookup Tables (10 KO + 10 EN) with smart bracket finder & interpolation, and 18-tool Free Embed Widget Studio with 18 instant 2027 MCP compute tools (calculate_and_handoff), URL-as-API pre-filled deep-links (?param=val&compare=1#tool), live range sliders, CSV export, verified 2027 Korean paycheck/dual-income tax/N-job side-hustle NHIS/youth savings/business/expat tax/housing/retirement/payroll/auto benchmarks, Multimodal Vision OCR Router & AI Coding Team/Cloud FinOps, and South Korea Inbound Travel.",
   "url": "https://haru-tools-telemetry.minstar-haru.workers.dev/mcp",
   "documentationUrl": "https://minstar.github.io/haru-tools/llms.txt",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "iconUrl": "https://minstar.github.io/haru-tools/mark.svg",
   "provider": {
     "organization": "Minbyul Jeong · Haru Tools",
@@ -47,7 +47,7 @@
     {
       "id": "korea-finance-tax-housing",
       "name": "Korea Finance, Tax, Expat, Housing, Retirement, Payroll & Auto Benchmarks (2026-2027)",
-      "description": "Verified 2026-2027 Korean statutory calculators covering Sole Proprietorship / Freelancer vs. 1-Person Corporation tax & NHIS break-even (sole-vs-corp-tax), Foreign Worker 19% Flat Tax vs. progressive income tax break-even with housing benefits (expat-flat-tax-breakeven), South Korea F-2-7 Points-Based Resident Visa 80-point score evaluator (korea-f27-visa-points), Year-End Tax Refund (25% card threshold), Marriage & Childbirth 300M KRW Gift Tax deduction, Mortgage Stress DSR Phase 3 (40% cap), 2027 Seoul/Metro Cheongyak safety margins, 1-home upgrade 1.2B tax exemption, NPS Early (-30%) vs Delayed (+36%) pension break-even, Retirement private pension 15M & NHIS 20M dependent cliff, ETF Dividend Compound & ISA/Pension 9.9%/16.5% tax shelters, Minimum Wage (10,320 KRW) & Weekly Holiday Pay, Parental Leave 6+6 (4.5M cap), and Car Acquisition Tax & Installment.",
+      "description": "Verified 2026-2027 Korean statutory calculators covering 2027 Dual-Income Couple Year-End Tax Optimizer (dual-income-tax-optimizer), 2027 N-Job Side-Hustle Tax Reserve & Extra NHIS 8.1894% >20M Cliff (njob-side-hustle-nhis-tax), Sole Proprietorship / Freelancer vs. 1-Person Corporation tax & NHIS break-even (sole-vs-corp-tax), Foreign Worker 19% Flat Tax vs. progressive income tax break-even with housing benefits (expat-flat-tax-breakeven), South Korea F-2-7 Points-Based Resident Visa 80-point score evaluator (korea-f27-visa-points), Year-End Tax Refund (25% card threshold + 2027 child/marriage credits), Marriage & Childbirth 300M KRW Gift Tax deduction, Mortgage Stress DSR Phase 3 (40% cap), 2027 Seoul/Metro Cheongyak safety margins, 1-home upgrade 1.2B tax exemption, NPS Early (-30%) vs Delayed (+36%) pension break-even, Retirement private pension 15M & NHIS 20M dependent cliff, ETF Dividend Compound & ISA/Pension 9.9%/16.5% tax shelters, 2027 Minimum Wage (10,700 KRW) & Weekly Holiday Pay, Parental Leave 6+6 (4.5M cap), and Car Acquisition Tax & Installment.",
       "tags": [
         "korea-finance",
         "korea-tax",
@@ -78,7 +78,7 @@
     {
       "id": "ai-cloud-finops",
       "name": "AI Infra, LLM & Cloud FinOps Unit Economics",
-      "description": "Deterministic December 2026 AI infrastructure and engineering unit-cost calculators for MCP Tool Schema Context Bloat vs. Dynamic Tool Search defer_loading (mcp-context-bloat-cost), LLM GPU VRAM & KV-Cache Quantization (FP16/FP8/INT4/2-bit) and self-host vs. API break-even (vram-selfhost-breakeven), Agentic RL Rollout & Post-Training GPU cost comparing on-policy GRPO/PPO vs. off-policy replay buffers, external MCP/search tool-wait stalls, and LoRA/TT-OPD (rl-posttraining-cost), Search-Agent Over-Reflection quadratic post-confirmation token waste & SERP API spend (agent-overreflection-waste), Realtime Voice API audio tokens and Reasoning Model hidden thinking-token multipliers (o3, Claude extended thinking, Gemini 2.5 thinking), Prompt Caching 5m (1.25x) vs 1h (2.0x) TTL and Batch 50% ROI, Multi-Step ReAct Agent O(N^2) context + Web Search API ledgers, $20/$200 AI subscription vs BYOK API break-even, 7-model LLM pricing budgets, RAG chunk overlap embedding, LLM-as-a-Judge eval, GPU hours, and Cloudflare R2.",
+      "description": "Deterministic 2027 AI infrastructure and engineering unit-cost calculators for Multimodal Vision OCR & Document Router Cost comparing 2-tier Gemini 2.5 Flash + Claude Sonnet 4 escalation vs GPT-4.1/legacy OCR (multimodal-ocr-router-cost), AI Coding Agent Team Cost (coding-agent-team-cost), MCP Tool Schema Context Bloat vs. Dynamic Tool Search defer_loading (mcp-context-bloat-cost), LLM GPU VRAM & KV-Cache Quantization (FP16/FP8/INT4/2-bit) and self-host vs. API break-even (vram-selfhost-breakeven), Agentic RL Rollout & Post-Training GPU cost comparing on-policy GRPO/PPO vs. off-policy replay buffers, external MCP/search tool-wait stalls, and LoRA/TT-OPD (rl-posttraining-cost), Search-Agent Over-Reflection quadratic post-confirmation token waste & SERP API spend (agent-overreflection-waste), Realtime Voice API audio tokens and Reasoning Model hidden thinking-token multipliers (o3, Claude extended thinking, Gemini 2.5 thinking), Prompt Caching 5m (1.25x) vs 1h (2.0x) TTL and Batch 50% ROI, Multi-Step ReAct Agent O(N^2) context + Web Search API ledgers, $20/$200 AI subscription vs BYOK API break-even, 7-model LLM pricing budgets, RAG chunk overlap embedding, LLM-as-a-Judge eval, GPU hours, and Cloudflare R2.",
       "tags": [
         "ai-finops",
         "vram-kv-cache",
@@ -127,7 +127,7 @@
     {
       "id": "url-as-api-handoff",
       "name": "URL-as-API Pre-Filled Interactive Handoff & Baseline Diff",
-      "description": "Construct deterministic, zero-login pre-filled calculator deep-links (?param=val&compare=1#tool) across all 135 Korean and 52 English simulators, query static CORS-enabled JSON parameter schemas (/api/v1/tools/{slug}.json) and verified statutory/market benchmarks (/api/v1/benchmarks.json, /api/v1/live-market.json), and land users directly on #tool with pinned baseline comparison deltas.",
+      "description": "Construct deterministic, zero-login pre-filled calculator deep-links (?param=val&compare=1#tool) across all 148 Korean and 65 English simulators (213 total + 20 Master Lookup Tables + 18 instant MCP compute tools), query static CORS-enabled JSON parameter schemas (/api/v1/tools/{slug}.json) and verified statutory/market benchmarks (/api/v1/benchmarks.json, /api/v1/live-market.json), and land users directly on #tool with pinned baseline comparison deltas.",
       "tags": [
         "url-as-api",
         "deeplink",
