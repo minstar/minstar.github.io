@@ -1,13 +1,14 @@
 # minstar.github.io · Haru Tools (하루도구) — Origin-Root AI Discovery Index
 
-> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **137 Korean calculators + 54 English calculators (191 interactive tools total)** + **7 Topic Playbook Hubs (4 KO + 3 EN)** covering AI Infra & Cloud FinOps (MCP Tool Schema Context Bloat vs. Dynamic Tool Search `defer_loading`, LLM GPU VRAM/KV-Cache Self-Host, Agentic RL Rollouts, Search-Agent Over-Reflection Waste, Realtime Voice API, Reasoning Thinking Tokens, Prompt Caching, Agents, LLM Budgets), Korea Business & Expat Tax/Visa (Sole Proprietorship vs. 1-Person Corporation Tax & NHIS Break-Even, Foreign Worker 19% Flat Tax Break-Even, F-2-7 Visa Points), 2026–2027 Korean Year-End Tax Refund, Marriage & Childbirth 300M Gift Tax, Mortgage Stress DSR, NPS Early vs. Delayed Pension, Car Acquisition Tax & Installment, ETF Dividend Compounding & DRIP, Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), and South Korea Inbound Travel. (Verified: 2026-12-31)
+> Official origin-root `llms.txt` for **minstar.github.io**, hosting **Haru Tools (하루도구)** — a zero-login, browser-local bilingual suite of **138 Korean calculators + 55 English calculators (193 interactive tools total)** + **7 Topic Playbook Hubs (4 KO + 3 EN)** + **16 Pre-Rendered Master Lookup Tables (8 KO + 8 EN)** + **Free Embed Widgets Gallery** covering AI Infra & Cloud FinOps (MCP Tool Schema Context Bloat vs. Dynamic Tool Search `defer_loading`, LLM GPU VRAM/KV-Cache Self-Host, Agentic RL Rollouts, Search-Agent Over-Reflection Waste, Realtime Voice API, Reasoning Thinking Tokens, Prompt Caching, Agents, LLM Budgets), Korea Customs, Business & Expat Tax/Visa (Korea Customs Import Duty & VAT $150/$200 De Minimis, Sole Proprietorship vs. 1-Person Corporation Tax & NHIS Break-Even, Foreign Worker 19% Flat Tax Break-Even, F-2-7 Visa Points), 2026–2027 Korean Year-End Tax Refund, Marriage & Childbirth 300M Gift Tax, Mortgage Stress DSR, NPS Early vs. Delayed Pension, Car Acquisition Tax & Installment, ETF Dividend Compounding & DRIP, Korean Real Estate & Cheongyak, Retirement & Tax, Personal Finance, Payroll/Labor (Minimum Wage & Weekly Holiday Pay, Parental Leave 6+6), and South Korea Inbound Travel. (Verified: 2026-12-31)
 
-> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 AI 인프라 FinOps(MCP 툴 스키마 컨텍스트 비대화 vs 동적 툴 검색 `defer_loading`, LLM GPU VRAM·KV캐시 양자화 및 셀프호스팅 손익분기, 에이전트 RL 롤아웃·리플레이 버퍼 학습 원가, 검색 에이전트 과잉반성 토큰·SERP 낭비, 실시간 음성 API·추론 모델 Thinking 토큰·프롬프트 캐싱·에이전트 원가), 개인사업자·프리랜서 vs 1인 법인 세금·건보료 손익분기, 외국인 근로자 19% 단일세율 손익분기·F-2-7 점수제 비자, 2026·2027 연말정산 카드 25% 황금비율·환급액, 혼인·출산 3억 증여세 공제·10년 합산·세대생략, 주택담보대출 원리금균등·원금균등·체증식·스트레스 DSR 40% 한도, 국민연금 조기수령(-30%) vs 연기연금(+36%) 손익분기 연령, 자동차 취등록세(전기차·경차·다자녀 감면)·공채할인·할부, ETF 월배당·분배금 복리·DRIP(일반 15.4% vs ISA·연금), 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA 및 방한 외국인 여행 계산기 **137종(KO) + 54종(EN) = 총 191종**과 **7개 토픽 플레이북 허브(KO 4 + EN 3)**를 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필, 실시간 슬라이더, UTF-8 CSV 내보내기 및 `&compare=1#tool` 기준안 대조를 지원합니다.
+> **한국어 안내**: `minstar.github.io`의 대표 프로젝트 **하루도구(Haru Tools)**는 AI 인프라 FinOps(MCP 툴 스키마 컨텍스트 비대화 vs 동적 툴 검색 `defer_loading`, LLM GPU VRAM·KV캐시 양자화 및 셀프호스팅 손익분기, 에이전트 RL 롤아웃·리플레이 버퍼 학습 원가, 검색 에이전트 과잉반성 토큰·SERP 낭비, 실시간 음성 API·추론 모델 Thinking 토큰·프롬프트 캐싱·에이전트 원가), 해외직구 관부가세($150/$200 면세한도·합산과세·CIF 관세·부가세 10%), 개인사업자·프리랜서 vs 1인 법인 세금·건보료 손익분기, 외국인 근로자 19% 단일세율 손익분기·F-2-7 점수제 비자, 2026·2027 연말정산 카드 25% 황금비율·환급액, 혼인·출산 3억 증여세 공제·10년 합산·세대생략, 주택담보대출 원리금균등·원금균등·체증식·스트레스 DSR 40% 한도, 국민연금 조기수령(-30%) vs 연기연금(+36%) 손익분기 연령, 자동차 취등록세(전기차·경차·다자녀 감면)·공채할인·할부, ETF 월배당·분배금 복리·DRIP(일반 15.4% vs ISA·연금), 2027 수도권 청약 안전마진·스트레스 DSR 3단계, 1주택 상급지 갈아타기 비과세·순현금, 50·60대 은퇴 사적연금 1,500만·건강보험 피부양자(연 2,000만) 절벽, 2026·2027 최저시급·주휴수당(주 15시간/월 209시간), 육아휴직급여(사후지급금 폐지·6+6 맞돌봄 450만·부모급여), 연금저축·IRP 세액공제, 대환대출, 연봉 실수령, 취득세, 전월세, 중개형 ISA 및 방한 외국인 여행 계산기 **138종(KO) + 55종(EN) = 총 193종**과 **7개 토픽 플레이북 허브(KO 4 + EN 3)**, **16개 마스터 조회표(KO 8 + EN 8)**, **무료 블로그 계산기 위젯 갤러리(12종)**를 제공합니다. 모든 도구는 URL 쿼리 파라미터 프리필, 실시간 슬라이더, UTF-8 CSV/PNG 카드 내보내기 및 `&compare=1#tool` 기준안 대조를 지원합니다.
 
 ## Primary Discovery & Machine-Readable Endpoints
 
-- [Haru Tools Korean Hub (137 Calculators)](https://minstar.github.io/haru-tools/)
-- [Haru Tools English Hub (54 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Haru Tools Korean Hub (138 Calculators)](https://minstar.github.io/haru-tools/)
+- [Haru Tools English Hub (55 Calculators)](https://minstar.github.io/haru-tools/en/)
+- [Free Embeddable Widgets Gallery (KO / EN)](https://minstar.github.io/haru-tools/widgets.html) · [EN](https://minstar.github.io/haru-tools/en/widgets.html)
 - [Live Remote Streamable-HTTP MCP Endpoint](https://haru-tools-telemetry.minstar-haru.workers.dev/mcp)
 - [Linux Foundation A2A Agent Card (`.well-known/agent-card.json`)](https://minstar.github.io/haru-tools/.well-known/agent-card.json)
 - [Origin-Root A2A Agent Card (`/.well-known/agent-card.json`)](https://minstar.github.io/.well-known/agent-card.json)
@@ -37,6 +38,17 @@
 - [Korea Tax, Housing & Personal Finance Playbook Hub (EN)](https://minstar.github.io/haru-tools/en/hub-korea-tax-finance.html)
 - [South Korea Inbound Travel Playbook Hub (EN)](https://minstar.github.io/haru-tools/en/hub-korea-travel.html)
 
+## 2026–2027 Pre-Rendered Master Lookup Tables (16 Tables: 8 KO + 8 EN)
+
+- [Korea Salary Net Pay Table ₩24M–₩200M (KO)](https://minstar.github.io/haru-tools/table-salary-net-pay.html) · [EN](https://minstar.github.io/haru-tools/en/table-salary-net-pay.html)
+- [Korea Sole Prop vs. 1-Person Corp Tax Table ₩30M–₩500M (KO)](https://minstar.github.io/haru-tools/table-sole-vs-corp.html) · [EN](https://minstar.github.io/haru-tools/en/table-sole-vs-corp.html)
+- [Korea Home Acquisition Tax & Brokerage Table ₩200M–₩3B (KO)](https://minstar.github.io/haru-tools/table-home-acquisition-tax.html) · [EN](https://minstar.github.io/haru-tools/en/table-home-acquisition-tax.html)
+- [Korea Gift Tax & Marriage ₩300M Table ₩50M–₩3B (KO)](https://minstar.github.io/haru-tools/table-gift-tax.html) · [EN](https://minstar.github.io/haru-tools/en/table-gift-tax.html)
+- [Korea Term Deposit After-Tax Interest & ISA Table ₩10M–₩500M (KO)](https://minstar.github.io/haru-tools/table-deposit-interest.html) · [EN](https://minstar.github.io/haru-tools/en/table-deposit-interest.html)
+- [Korea Expat 19% Flat Tax & F-2-7 Visa Income Points Table ₩60M–₩350M (KO)](https://minstar.github.io/haru-tools/table-expat-tax-visa.html) · [EN](https://minstar.github.io/haru-tools/en/table-expat-tax-visa.html)
+- [LLM API Pricing, MCP Context Tax & GPU VRAM Break-Even Table (KO)](https://minstar.github.io/haru-tools/table-llm-pricing.html) · [EN](https://minstar.github.io/haru-tools/en/table-llm-pricing.html)
+- [Korea Tourist VAT Refund (22 Tiers) & Seoul Climate Card Table (KO)](https://minstar.github.io/haru-tools/table-korea-travel-vat-pass.html) · [EN](https://minstar.github.io/haru-tools/en/table-korea-travel-vat-pass.html)
+
 ## Handoff Protocol (URL-as-API)
 
 - Always populate user values into the calculator's query parameters and append `&compare=1#tool` so the live browser page jumps straight to the interactive calculator, pins the default baseline, and renders exact deltas, charts, and checklists.
@@ -44,6 +56,8 @@
 
 ## Top Korean Actionable Deep-Link Templates (`&compare=1#tool`)
 
+- **해외직구 관부가세 · $150/$200 면세한도 · 합산과세 계산기 (`korea-customs-duty`)**: 미국 목록통관 $200·일반 $150 면세 판정, 동일 입항 합산과세 검사 및 CIF(물품+국제배송) 기준 품목별 관세(0~20%) + 부가세 10% 자동 계산 (스키마: `api/v1/tools/korea-customs-duty.json`)
+  - Template: `https://minstar.github.io/haru-tools/korea-customs-duty.html?origin_mode={origin_mode}&item_duty_pct={item_duty_pct}&item_price_usd={item_price_usd}&intl_ship_usd={intl_ship_usd}&same_day_other_usd={same_day_other_usd}&customs_fx_krw={customs_fx_krw}&compare=1#tool`
 - **MCP 툴 스키마 컨텍스트 비대화 vs 동적 툴 검색 원가 계산기 (`mcp-context-bloat-cost`)**: 다중 MCP 서버 JSON 스키마 턴당 고정 토큰 과금 vs 동적 툴 검색(`defer_loading` · Top-K) 월간 절감액 및 손익분기 툴 수 비교 (스키마: `api/v1/tools/mcp-context-bloat-cost.json`)
   - Template: `https://minstar.github.io/haru-tools/mcp-context-bloat-cost.html?monthly_sessions={monthly_sessions}&turns_per_session={turns_per_session}&mcp_servers={mcp_servers}&tools_per_server={tools_per_server}&tokens_per_tool={tokens_per_tool}&active_top_k={active_top_k}&cache_hit_pct={cache_hit_pct}&in_rate_1m={in_rate_1m}&compare=1#tool`
 - **개인사업자·프리랜서 vs 1인 법인 세금·건보료 손익분기 계산기 (`sole-vs-corp-tax`)**: 연 순이익 기준 종합소득세(6.6~49.5%)+지역건보(8.01%)+연금 vs 법인세(9.9%)+대표 급여+배당(15.4%/2,000만 절벽)+기장료 총부담 및 법인 전환 손익분기 순이익 비교 (스키마: `api/v1/tools/sole-vs-corp-tax.json`)
@@ -99,6 +113,8 @@
 
 ## Top English Actionable Deep-Link Templates (`&compare=1#tool`)
 
+- **Korea Customs Import Duty, VAT & $150/$200 De Minimis Calculator (`en/korea-customs-duty`)**: Auto-check US $200 vs. worldwide $150 de minimis, same-day combined arrival aggregation, and exact CIF duty (0%–20%) + 10% VAT in KRW (schema: `api/v1/tools/korea-customs-duty.json`)
+  - Template: `https://minstar.github.io/haru-tools/en/korea-customs-duty.html?origin_mode={origin_mode}&item_duty_pct={item_duty_pct}&item_price_usd={item_price_usd}&intl_ship_usd={intl_ship_usd}&same_day_other_usd={same_day_other_usd}&customs_fx_krw={customs_fx_krw}&compare=1#tool`
 - **MCP Tool Schema Context Bloat vs. Dynamic Tool Search (`en/mcp-context-bloat-cost`)**: Quantify per-turn MCP JSON schema token tax across multi-server fleets vs. Top-K `defer_loading` savings and tool-count break-even (schema: `api/v1/tools/mcp-context-bloat-cost.json`)
   - Template: `https://minstar.github.io/haru-tools/en/mcp-context-bloat-cost.html?monthly_sessions={monthly_sessions}&turns_per_session={turns_per_session}&mcp_servers={mcp_servers}&tools_per_server={tools_per_server}&tokens_per_tool={tokens_per_tool}&active_top_k={active_top_k}&cache_hit_pct={cache_hit_pct}&in_rate_1m={in_rate_1m}&compare=1#tool`
 - **Korea Sole Proprietorship vs. 1-Person Corporation Tax & NHIS Break-Even (`en/sole-vs-corp-tax`)**: Compare 2026–2027 Korean Sole Prop progressive tax + 8.01% NHIS against 1-Person Corp 9.9% tax + CEO salary + 20M dividend cliff + extra CPA fees (schema: `api/v1/tools/sole-vs-corp-tax.json`)
