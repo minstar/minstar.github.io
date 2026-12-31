@@ -455,3 +455,43 @@ ul.pub-list > li::before {
       padding-bottom: 10px;
     }
   }
+
+/* ---- Auto-collapsing responsive AdSense unit (0px when unfilled) ---- */
+ins.adsbygoogle[data-ad-status="unfilled"],
+.root-ad-wrap.is-unfilled,
+.root-ad-wrap:has(ins[data-ad-status="unfilled"]) {
+  display: none !important;
+}
+.root-ad-wrap {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.root-ad-wrap ins.adsbygoogle {
+  display: block;
+  width: 100%;
+}
+.root-ad-wrap.is-filled,
+.root-ad-wrap:has(ins[data-ad-status="filled"]) {
+  margin: 22px auto 14px;
+  padding: 12px 14px;
+  border: 1px solid #eaecef;
+  border-radius: 8px;
+  background: #fafbfc;
+}
+.root-ad-label {
+  display: none;
+  font-size: 10px;
+  letter-spacing: .08em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.root-ad-wrap.is-filled .root-ad-label,
+.root-ad-wrap:has(ins[data-ad-status="filled"]) .root-ad-label {
+  display: block;
+}
